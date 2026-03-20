@@ -1,0 +1,10 @@
+C:\Users\kads\source\repos\самостоятельная№1_coder\самостоятельная№1_coder\bin\Debug\самостоятельная№1_coder.exe.config
+C:\Users\kads\source\repos\самостоятельная№1_coder\самостоятельная№1_coder\bin\Debug\самостоятельная№1_coder.exe
+C:\Users\kads\source\repos\самостоятельная№1_coder\самостоятельная№1_coder\bin\Debug\самостоятельная№1_coder.pdb
+C:\Users\kads\source\repos\самостоятельная№1_coder\самостоятельная№1_coder\obj\Debug\самостоятельная№1_coder.csproj.AssemblyReference.cache
+C:\Users\kads\source\repos\самостоятельная№1_coder\самостоятельная№1_coder\obj\Debug\самостоятельная_1_coder.Form1.resources
+C:\Users\kads\source\repos\самостоятельная№1_coder\самостоятельная№1_coder\obj\Debug\самостоятельная_1_coder.Properties.Resources.resources
+C:\Users\kads\source\repos\самостоятельная№1_coder\самостоятельная№1_coder\obj\Debug\самостоятельная№1_coder.csproj.GenerateResource.cache
+C:\Users\kads\source\repos\самостоятельная№1_coder\самостоятельная№1_coder\obj\Debug\самостоятельная№1_coder.csproj.CoreCompileInputs.cache
+C:\Users\kads\source\repos\самостоятельная№1_coder\самостоятельная№1_coder\obj\Debug\самостоятельная№1_coder.exe
+C:\Users\kads\source\repos\самостоятельная№1_coder\самостоятельная№1_coder\obj\Debug\самостоятельная№1_coder.pdb
